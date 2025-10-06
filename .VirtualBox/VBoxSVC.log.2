@@ -1,0 +1,57 @@
+00:00:00.004321 main     VirtualBox COM Server 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.004323 main     Log opened 2024-04-16T11:45:28.659692000Z
+00:00:00.004324 main     Build Type: release
+00:00:00.004329 main     OS Product: Windows 11
+00:00:00.004330 main     OS Release: 10.0.22631
+00:00:00.004330 main     OS Service Pack: 
+00:00:00.033011 main     DMI Product Name: HP Pavilion Laptop 14-dv1xxx
+00:00:00.046133 main     DMI Product Version: Type1ProductConfigId
+00:00:00.046145 main     Firmware type: UEFI
+00:00:00.046769 main     Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.046820 main     Host RAM: 16133MB (15.7GB) total, 3577MB (3.4GB) available
+00:00:00.046827 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.046828 main     Process ID: 20556
+00:00:00.046828 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.299311          VirtualBox: object creation starts
+00:00:00.306353          Home directory: 'C:\Users\musta\.VirtualBox'
+00:00:00.307538          Installed Drivers:
+00:00:00.318249            C:\windows\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.0.12.9484)
+00:00:00.320687            C:\windows\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.0.12.9484)
+00:00:00.322384            C:\windows\system32\DRIVERS\VBoxSup.sys (Version: 7.0.12.9484)
+00:00:00.324953            C:\windows\system32\DRIVERS\VBoxNetAdp6.sys (Version: 7.0.12.9484)
+00:00:01.103255          Loading settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:01.119859          usbLibGetDevices: Starting USB device enumeration
+00:00:01.138190          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:01.143380          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:01.146466          USB: Unknown USB device detected (idVendor: 0x0408, idProduct: 0x5423)
+00:00:01.221461          HostDnsMonitor: initializing
+00:00:01.237661          HostDnsMonitor: updating information
+00:00:01.240159          HostDnsMonitor: old information
+00:00:01.240160            no server entries
+00:00:01.240161            no domain set
+00:00:01.240161            no search string entries
+00:00:01.240161          HostDnsMonitor: new information
+00:00:01.240161            server 1: 10.64.34.101
+00:00:01.240162            server 2: 10.151.0.105
+00:00:01.240162            server 3: 10.151.0.106
+00:00:01.240162            domain: eduroam.thomasmore.be
+00:00:01.240163            no search string entries
+00:00:01.270180          VD: VDInit finished with VINF_SUCCESS
+00:00:01.302667          Loading settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:01.325661          Loading settings file "C:\Users\musta\VirtualBox VMs\ub4\ub4.vbox" with version "1.19-windows"
+00:00:01.330152          VirtualBox: object created
+00:00:01.475225          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:01.837819          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:01.838630          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:01.902211          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:01.902809          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:01.910270          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:03.576577          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:06:09.070440 main     VirtualBox: object deletion starts
+00:06:09.073818 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\musta\VirtualBox VMs\ubuntu\Snapshots/{0d176c2e-0791-40ed-87a9-c750ffb672c4}.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:06:09.083387 main     ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={6cc49055-dad4-4496-85cf-3f76bcb3b5fa} aComponent={SnapshotWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:06:09.085869 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\musta\VirtualBox VMs\ub4\ub4.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:06:09.089751 main     HostDnsMonitor: shutting down ...
+00:06:09.089874 main     HostDnsMonitor: shut down
+00:06:09.094693 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={7682d5eb-f00e-44f1-8ca2-99d08b1cd607} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:06:09.096286 main     VirtualBox: object deleted

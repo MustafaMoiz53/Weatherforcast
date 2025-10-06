@@ -1,0 +1,21 @@
+00:00:00.470323 VirtualBox NAT Network 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.470325 Log opened 2024-04-16T11:54:37.444587700Z
+00:00:00.470326 Build Type: release
+00:00:00.470330 OS Product: Windows 11
+00:00:00.470331 OS Release: 10.0.22631
+00:00:00.470331 OS Service Pack: 
+00:00:00.575259 DMI Product Name: HP Pavilion Laptop 14-dv1xxx
+00:00:00.580670 DMI Product Version: Type1ProductConfigId
+00:00:00.580685 Firmware type: UEFI
+00:00:00.581257 Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.581278 Host RAM: 16133MB (15.7GB) total, 3782MB (3.6GB) available
+00:00:00.581285 Executable: C:\Program Files\Oracle\VirtualBox\VBoxNetNAT.exe
+00:00:00.581286 Process ID: 17384
+00:00:00.581286 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.601125 IPv4 loopback mapping 0: 127.0.0.1=2
+00:00:00.645995 SUP: Opened VMMR0.r0 (C:\Program Files\Oracle\VirtualBox\VMMR0.r0) at 0xXXXXXXXXXXXXXXXX loaded by the native ring-0 loader.
+00:00:00.646013 SUP: windbg> .reload /f C:\Program Files\Oracle\VirtualBox\VMMR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:00.648451 netif NT0: mac 52:54:00:12:35:00
+00:00:00.648469 netif NT0: inet 192.168.0.1 netmask 255.255.255.0
+03:41:19.694287 run: shutdown
+03:41:19.694429 Terminating

@@ -1,0 +1,19 @@
+24:22:37.428021 dns-monitor Log continuation - Log started 2024-04-16T11:54:17.194613800Z
+24:22:37.428081 dns-monitor HostDnsMonitor: unchanged
+24:28:23.478218 USBPROXY usbLibGetDevices: Starting USB device enumeration
+24:28:23.511795 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+24:28:23.512103 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+24:28:23.512623 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+28:08:27.798619 dns-monitor HostDnsMonitor: updating information
+28:08:27.798696 dns-monitor HostDnsMonitor: unchanged
+28:11:48.120250 USBPROXY usbLibGetDevices: Starting USB device enumeration
+28:11:48.137327 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+28:11:48.139296 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+28:16:31.823392 main     VirtualBox: object deletion starts
+28:16:31.825557 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\musta\VirtualBox VMs\ubuntu\Snapshots/{0d176c2e-0791-40ed-87a9-c750ffb672c4}.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+28:16:31.830116 main     ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={6cc49055-dad4-4496-85cf-3f76bcb3b5fa} aComponent={SnapshotWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+28:16:31.830789 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\musta\VirtualBox VMs\ub4\ub4.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+28:16:31.834600 main     HostDnsMonitor: shutting down ...
+28:16:31.834872 main     HostDnsMonitor: shut down
+28:16:31.841796 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={7682d5eb-f00e-44f1-8ca2-99d08b1cd607} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+28:16:31.842628 main     VirtualBox: object deleted

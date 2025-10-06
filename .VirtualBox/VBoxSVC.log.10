@@ -1,0 +1,322 @@
+00:00:00.003262 main     VirtualBox COM Server 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.003265 main     Log opened 2024-02-26T09:25:00.374156500Z
+00:00:00.003266 main     Build Type: release
+00:00:00.003272 main     OS Product: Windows 11
+00:00:00.003273 main     OS Release: 10.0.22631
+00:00:00.003273 main     OS Service Pack: 
+00:00:00.026805 main     DMI Product Name: HP Pavilion Laptop 14-dv1xxx
+00:00:00.040043 main     DMI Product Version: Type1ProductConfigId
+00:00:00.040056 main     Firmware type: UEFI
+00:00:00.040641 main     Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.040667 main     Host RAM: 16133MB (15.7GB) total, 6597MB (6.4GB) available
+00:00:00.040671 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.040672 main     Process ID: 25372
+00:00:00.040672 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.125568          VirtualBox: object creation starts
+00:00:00.125870          Home directory: 'C:\Users\musta\.VirtualBox'
+00:00:00.125986          Installed Drivers:
+00:00:00.128174            C:\windows\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.0.12.9484)
+00:00:00.129020            C:\windows\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.0.12.9484)
+00:00:00.129605            C:\windows\system32\DRIVERS\VBoxSup.sys (Version: 7.0.12.9484)
+00:00:00.130449            C:\windows\system32\DRIVERS\VBoxNetAdp6.sys (Version: 7.0.12.9484)
+00:00:00.139212          Loading settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:00.144385          usbLibGetDevices: Starting USB device enumeration
+00:00:00.189120          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:00.189279          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.193237          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.193320          USB: Unknown USB device detected (idVendor: 0x0408, idProduct: 0x5423)
+00:00:00.193401          USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+00:00:00.256973          HostDnsMonitor: initializing
+00:00:00.272957          HostDnsMonitor: updating information
+00:00:00.272995          HostDnsMonitor: old information
+00:00:00.272995            no server entries
+00:00:00.272996            no domain set
+00:00:00.272996            no search string entries
+00:00:00.272996          HostDnsMonitor: new information
+00:00:00.272997            server 1: 10.64.34.101
+00:00:00.272997            server 2: 10.151.0.105
+00:00:00.272997            server 3: 10.151.0.106
+00:00:00.272998            domain: eduroam.thomasmore.be
+00:00:00.272998            no search string entries
+00:00:00.275571          VD: VDInit finished with VINF_SUCCESS
+00:00:00.283195          Loading settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:00.290205          Loading settings file "C:\Users\musta\VirtualBox VMs\ub4\ub4.vbox" with version "1.19-windows"
+00:00:00.290757          VirtualBox: object created
+00:00:00.351318          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:00.356419          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:00.356759          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:00.360120          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:00.360326          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:00.363789          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:01.768153          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Aborted)}, preserve=false aResultDetail=0
+00:00:04.789255          Launched VM: 2944921264 pid: 22940 (0x599c) frontend: GUI/Qt name: ubuntu
+00:00:04.808429          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Aborted)}, preserve=false aResultDetail=0
+00:00:11.022688          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Aborted)}, preserve=false aResultDetail=0
+00:00:12.463043          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:18.468826          ERROR [COM]: aRC=VBOX_E_IPRT_ERROR (0x80bb0005) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={Saved screenshot data is not available (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:00:19.008415          VM 'ubuntu' starts using NAT network 'CT'
+00:00:19.010038          HostDnsMonitorProxy::GetDomainName: eduroam.thomasmore.be
+00:00:19.010630          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:19.016997          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:19.017050          HostDnsMonitorProxy::GetNameServers:
+00:00:19.017060            name server 1: 10.64.34.101
+00:00:19.017071            name server 2: 10.151.0.105
+00:00:19.017079            name server 3: 10.151.0.106
+00:00:19.017312          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:19.024195          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:19.024572          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:00:19.032890          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:00:19.061479          NetworkServiceRunning: started 'VBoxNetDHCP.exe', pid 00003b04
+00:00:19.085474          NetworkServiceRunning: started 'VBoxNetNAT.exe', pid 00008a00
+00:00:19.085580          Started NAT network 'CT'
+00:00:19.086362          Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:19.096478          Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:00:19.119600          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:19.122681          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Starting)}, preserve=false aResultDetail=0
+00:00:21.766464          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:21.767451          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:21.853177          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:22.430118          HostDnsMonitorProxy::GetNameServers:
+00:00:22.430135            name server 1: 10.64.34.101
+00:00:22.430140            name server 2: 10.151.0.105
+00:00:22.430144            name server 3: 10.151.0.106
+00:01:41.583672          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:02:11.740766          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Paused)}, preserve=false aResultDetail=0
+00:02:15.365480          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Stopping)}, preserve=false aResultDetail=0
+00:02:15.572338          Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:02:15.577139          Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:02:15.631083          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:02:17.077339 Watcher  VM 'ubuntu' stops using NAT network 'CT'
+00:02:17.082015 Watcher  NetworkServiceRunning: killing VBoxNetDHCP.exe, pid 00003b04...
+00:02:17.130022 Watcher  NetworkServiceRunning: VBoxNetNAT.exe (pid 00008a00) stopped: iStatus=0 enmReason=1
+00:02:17.130092 Watcher  Stopped NAT network 'CT'
+00:02:17.191679          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:02:29.892083          Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:02:29.896356          Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:02:29.925805          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:02:33.627924          Launched VM: 2976689824 pid: 32804 (0x8024) frontend: GUI/Qt name: ubuntu
+00:02:33.641370          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:02:39.201039          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:02:40.498108          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:02:46.472956          ERROR [COM]: aRC=VBOX_E_IPRT_ERROR (0x80bb0005) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={Saved screenshot data is not available (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:02:46.825393          VM 'ubuntu' starts using NAT network 'CT'
+00:02:46.825448          HostDnsMonitorProxy::GetDomainName: eduroam.thomasmore.be
+00:02:46.825600          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:02:46.829648          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:02:46.829672          HostDnsMonitorProxy::GetNameServers:
+00:02:46.829677            name server 1: 10.64.34.101
+00:02:46.829681            name server 2: 10.151.0.105
+00:02:46.829685            name server 3: 10.151.0.106
+00:02:46.829870          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:02:46.834197          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:02:46.834398          Saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml" with version "1.14-windows"
+00:02:46.838452          Finished saving settings file "C:\Users\musta\.VirtualBox\VirtualBox.xml"
+00:02:46.843869          NetworkServiceRunning: started 'VBoxNetDHCP.exe', pid 000085ec
+00:02:46.849527          NetworkServiceRunning: started 'VBoxNetNAT.exe', pid 000089c4
+00:02:46.849597          Started NAT network 'CT'
+00:02:46.850020          Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:02:46.855178          Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:02:46.880181          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Starting)}, preserve=false aResultDetail=0
+00:02:46.905391          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:02:48.044081          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:02:48.044420          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:02:48.104113          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:02:50.096738          HostDnsMonitorProxy::GetNameServers:
+00:02:50.096756            name server 1: 10.64.34.101
+00:02:50.096762            name server 2: 10.151.0.105
+00:02:50.096767            name server 3: 10.151.0.106
+00:03:17.079144          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:03:21.748520          Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:03:21.754271          Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:03:21.797840          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:39.310488 dns-monitor HostDnsMonitor: updating information
+00:06:39.310539 dns-monitor HostDnsMonitor: unchanged
+00:06:52.627303 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:06:52.627913 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:06:52.631730 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:36:49.428593 dns-monitor HostDnsMonitor: updating information
+00:36:49.428694 dns-monitor HostDnsMonitor: unchanged
+05:30:27.198132 dns-monitor HostDnsMonitor: updating information
+05:30:27.198164 dns-monitor HostDnsMonitor: unchanged
+05:32:31.317244 Watcher  Saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+05:32:31.326050 Watcher  Finished saving settings file "C:\Users\musta\VirtualBox VMs\ubuntu\ubuntu.vbox"
+05:32:31.326884 Watcher  VM 'ubuntu' stops using NAT network 'CT'
+05:32:31.328734 Watcher  NetworkServiceRunning: killing VBoxNetDHCP.exe, pid 000085ec...
+05:32:31.361790 Watcher  NetworkServiceRunning: VBoxNetNAT.exe (pid 000089c4) stopped: iStatus=0 enmReason=1
+05:32:31.361818 Watcher  Stopped NAT network 'CT'
+05:32:31.398104          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Aborted)}, preserve=false aResultDetail=0
+05:32:36.365515 Watcher  Reaper: Pid 32804 (0x8024) exited normally: -1073741819 (0xc0000005)
+05:33:08.150904 dns-monitor HostDnsMonitor: updating information
+05:33:08.150953 dns-monitor HostDnsMonitor: unchanged
+05:34:45.666860 USBPROXY usbLibGetDevices: Starting USB device enumeration
+05:34:45.699885 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+05:34:45.700079 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+05:34:45.700822 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+05:34:45.700933 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+05:53:08.449860 USBPROXY usbLibGetDevices: Starting USB device enumeration
+05:53:08.465952 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+05:53:08.467397 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+05:54:31.849208 USBPROXY usbLibGetDevices: Starting USB device enumeration
+05:54:31.881629 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+05:54:31.881835 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+05:54:31.882158 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+05:54:31.882221 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+06:03:18.153622 dns-monitor HostDnsMonitor: updating information
+06:03:18.153648 dns-monitor HostDnsMonitor: unchanged
+06:21:19.537285 USBPROXY usbLibGetDevices: Starting USB device enumeration
+06:21:19.553241 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+06:21:19.554771 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+06:22:16.244061 USBPROXY usbLibGetDevices: Starting USB device enumeration
+06:22:16.276965 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+06:22:16.277199 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+06:22:16.277568 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+06:22:16.277632 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+07:42:27.468026 dns-monitor HostDnsMonitor: updating information
+07:42:27.468090 dns-monitor HostDnsMonitor: old information
+07:42:27.468098 dns-monitor   server 1: 10.64.34.101
+07:42:27.468104 dns-monitor   server 2: 10.151.0.105
+07:42:27.468110 dns-monitor   server 3: 10.151.0.106
+07:42:27.468115 dns-monitor   domain: eduroam.thomasmore.be
+07:42:27.468120 dns-monitor   no search string entries
+07:42:27.468126 dns-monitor HostDnsMonitor: new information
+07:42:27.468131 dns-monitor   no server entries
+07:42:27.468136 dns-monitor   no domain set
+07:42:27.468141 dns-monitor   no search string entries
+07:42:31.130493 dns-monitor HostDnsMonitor: updating information
+07:42:31.130523 dns-monitor HostDnsMonitor: old information
+07:42:31.130529 dns-monitor   no server entries
+07:42:31.130535 dns-monitor   no domain set
+07:42:31.130540 dns-monitor   no search string entries
+07:42:31.130545 dns-monitor HostDnsMonitor: new information
+07:42:31.130551 dns-monitor   no server entries
+07:42:31.130556 dns-monitor   domain: telenet.be
+07:42:31.130561 dns-monitor   no search string entries
+07:42:37.554460 dns-monitor HostDnsMonitor: updating information
+07:42:37.554592 dns-monitor HostDnsMonitor: old information
+07:42:37.554603 dns-monitor   no server entries
+07:42:37.554612 dns-monitor   domain: telenet.be
+07:42:37.554621 dns-monitor   no search string entries
+07:42:37.554635 dns-monitor HostDnsMonitor: new information
+07:42:37.554648 dns-monitor   server 1: 195.130.130.4
+07:42:37.554657 dns-monitor   server 2: 195.130.131.4
+07:42:37.554666 dns-monitor   domain: home
+07:42:37.554674 dns-monitor   no search string entries
+07:42:42.453204 dns-monitor HostDnsMonitor: updating information
+07:42:42.453226 dns-monitor HostDnsMonitor: unchanged
+07:43:10.882839 USBPROXY usbLibGetDevices: Starting USB device enumeration
+07:43:10.899241 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+07:43:10.901480 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:02:43.560793 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:02:43.601322 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:02:43.608370 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:02:44.519269 dns-monitor HostDnsMonitor: updating information
+12:02:44.519295 dns-monitor HostDnsMonitor: unchanged
+12:02:44.538911 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:02:44.559440 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:02:44.561220 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:03:01.380893 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:03:01.396978 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:03:01.399003 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:03:14.304062 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:03:14.304657 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:03:14.306870 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:03:15.998534 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:03:16.000003 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:03:16.003211 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:03:18.979817 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:03:18.981366 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:03:18.981601 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+12:03:18.982239 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:03:18.982303 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+12:03:27.973791 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:03:28.005901 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:03:28.006096 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+12:03:28.006380 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:04:24.124395 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:04:24.157216 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+12:04:24.157442 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+12:04:24.157733 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:06:08.298819 USBPROXY usbLibGetDevices: Starting USB device enumeration
+12:06:08.318133 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+12:06:08.318479 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+12:17:31.527262 dns-monitor HostDnsMonitor: updating information
+12:17:31.527306 dns-monitor HostDnsMonitor: unchanged
+12:55:35.765841 dns-monitor HostDnsMonitor: updating information
+12:55:35.765934 dns-monitor HostDnsMonitor: unchanged
+13:11:38.878359 dns-monitor HostDnsMonitor: updating information
+13:11:38.878382 dns-monitor HostDnsMonitor: unchanged
+13:17:41.922914 USBPROXY usbLibGetDevices: Starting USB device enumeration
+13:17:41.958298 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+13:17:41.958723 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+13:17:41.959431 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+13:17:41.959518 USBPROXY USB: Unknown USB device detected (idVendor: 0x0408, idProduct: 0x5423)
+13:38:17.986353 dns-monitor HostDnsMonitor: updating information
+13:38:17.986459 dns-monitor HostDnsMonitor: unchanged
+14:06:42.922119 dns-monitor HostDnsMonitor: updating information
+14:06:42.922154 dns-monitor HostDnsMonitor: unchanged
+14:06:55.854096 USBPROXY usbLibGetDevices: Starting USB device enumeration
+14:06:55.854539 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+14:06:55.857119 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+14:07:03.935035 USBPROXY usbLibGetDevices: Starting USB device enumeration
+14:07:03.935417 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+14:07:03.937794 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+14:08:38.986209 USBPROXY usbLibGetDevices: Starting USB device enumeration
+14:08:39.012137 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+14:08:39.015291 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+14:32:44.488885 dns-monitor HostDnsMonitor: updating information
+14:32:44.488917 dns-monitor HostDnsMonitor: unchanged
+22:48:52.800442 dns-monitor HostDnsMonitor: updating information
+22:48:52.800525 dns-monitor HostDnsMonitor: unchanged
+22:48:55.795033 MainPower Host suspending: Paused 0 VMs
+23:29:56.435536 MainPower Host resumed: Resumed 0 VMs
+23:29:58.528692 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:29:58.529056 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:29:58.555612 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:29:59.645226 dns-monitor HostDnsMonitor: updating information
+23:29:59.645357 dns-monitor HostDnsMonitor: old information
+23:29:59.645367 dns-monitor   server 1: 195.130.130.4
+23:29:59.645373 dns-monitor   server 2: 195.130.131.4
+23:29:59.645378 dns-monitor   domain: home
+23:29:59.645383 dns-monitor   no search string entries
+23:29:59.645388 dns-monitor HostDnsMonitor: new information
+23:29:59.645393 dns-monitor   no server entries
+23:29:59.645398 dns-monitor   no domain set
+23:29:59.645403 dns-monitor   no search string entries
+23:30:00.242495 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:30:00.258172 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:30:00.259962 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:30:04.666266 dns-monitor HostDnsMonitor: updating information
+23:30:04.666339 dns-monitor HostDnsMonitor: old information
+23:30:04.666343 dns-monitor   no server entries
+23:30:04.666347 dns-monitor   no domain set
+23:30:04.666351 dns-monitor   no search string entries
+23:30:04.666355 dns-monitor HostDnsMonitor: new information
+23:30:04.666359 dns-monitor   server 1: 10.64.34.101
+23:30:04.666407 dns-monitor   server 2: 10.151.0.105
+23:30:04.666413 dns-monitor   server 3: 10.151.0.106
+23:30:04.666417 dns-monitor   domain: eduroam.thomasmore.be
+23:30:04.666421 dns-monitor   no search string entries
+23:30:10.959073 dns-monitor HostDnsMonitor: updating information
+23:30:10.959116 dns-monitor HostDnsMonitor: unchanged
+23:30:50.455686 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:30:50.489078 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:30:50.489191 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+23:30:50.489324 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:30:50.491343 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+23:31:17.153115 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:31:17.184170 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:31:17.184264 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+23:31:17.184394 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:31:47.880388 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:31:47.912780 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:31:47.912936 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+23:31:47.913154 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:33:17.071974 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:33:17.104843 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:33:17.104974 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+23:33:17.105214 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+23:50:03.504984 USBPROXY usbLibGetDevices: Starting USB device enumeration
+23:50:03.521277 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&2c64783c&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+23:50:03.523216 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+24:00:15.169939 dns-monitor HostDnsMonitor: updating information
+24:00:15.171786 dns-monitor Log rotated - Log started 2024-02-26T09:25:00.374156500Z
